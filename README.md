@@ -1,8 +1,8 @@
-![Ele1ment — bots, backend and automation](assets/header.svg)
+![Ele1ment - bots, backend and automation](assets/header.svg)
 
 ### Hey, I'm Element 👋
 
-I work on Telegram bots, backend services and automation — connecting APIs, payments and the tools behind everyday workflows.
+I work on Telegram bots, backend services and automation - connecting APIs, payments and the tools behind everyday workflows.
 
 **Currently focused on**
 
